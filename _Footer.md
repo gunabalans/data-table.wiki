@@ -1,1 +1,1 @@
-[netkathir.com/](Netkathir Technologies Pvt. Ltd)
+[Netkathir Technologies Pvt. Ltd](netkathir.com)
